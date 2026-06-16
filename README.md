@@ -36,7 +36,8 @@ Follow these instructions to set up ResumeBridge on your local machine using XAM
    git clone [https://github.com/BlackKaiser1121/ResumeBridge.git](https://github.com/BlackKaiser1121/ResumeBridge.git)
    cd ResumeBridge
 
-#Setup Guide
+
+# SETUP GUIDE
 
 ## Requirements
 - XAMPP (Apache + MySQL + PHP 7.4+)
