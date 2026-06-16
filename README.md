@@ -1,6 +1,10 @@
-# ResumeBridge 🚀
+# ResumeBridge 
 
 ResumeBridge is an AI-powered career counseling platform that bridges the gap between your experience and your next opportunity. By leveraging advanced Large Language Models (LLMs), the platform analyzes uploaded resumes and intelligently recommends the top job roles a candidate is best suited for, complete with matching skills and actionable tips to land the job.
+
+<img width="1898" height="840" alt="res" src="https://github.com/user-attachments/assets/d61fa7f9-2dab-443e-8f09-333e8d87a158" />
+<img width="1896" height="927" alt="ResumeBridge" src="https://github.com/user-attachments/assets/bf27ab74-c37d-4322-a4f9-c2ffce61017a" />
+
 
 ## ✨ Features
 
