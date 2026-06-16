@@ -1,4 +1,42 @@
-# ResumeBridge — Setup Guide
+# ResumeBridge 🚀
+
+ResumeBridge is an AI-powered career counseling platform that bridges the gap between your experience and your next opportunity. By leveraging advanced Large Language Models (LLMs), the platform analyzes uploaded resumes and intelligently recommends the top job roles a candidate is best suited for, complete with matching skills and actionable tips to land the job.
+
+## ✨ Features
+
+* **AI-Powered Analysis:** Utilizes the OpenRouter API to parse resumes and generate highly accurate job matches.
+* **Flexible Input:** Supports raw text pasting and document uploads (.pdf, .txt, .docx).
+* **Smart Matching:** Provides a personalized career summary, top 3 job recommendations, skill alignment, and interview tips.
+* **User Authentication:** Secure login and registration system for users to save their data.
+* **History Dashboard:** Automatically saves past analyses, allowing users to review their matched jobs and AI feedback at any time.
+* **Responsive UI:** A modern, clean, and interactive user interface built with customized CSS and a Bento-box layout.
+
+## 🛠️ Tech Stack
+
+* **Frontend:** HTML5, CSS3, Vanilla JavaScript
+* **Backend:** PHP (PDO for secure database interactions)
+* **Database:** MySQL
+* **AI Integration:** OpenRouter API (cURL)
+* **Security:** Environment variables (`.env`) for API keys, secure password hashing, and prepared SQL statements to prevent injection.
+
+## 🚀 Getting Started
+
+Follow these instructions to set up ResumeBridge on your local machine using XAMPP or any standard Apache/MySQL environment.
+
+### Prerequisites
+* PHP >= 7.4
+* MySQL / MariaDB
+* Composer (Optional, if adding future PHP dependencies)
+* An OpenRouter API Key
+
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone [https://github.com/BlackKaiser1121/ResumeBridge.git](https://github.com/BlackKaiser1121/ResumeBridge.git)
+   cd ResumeBridge
+
+#Setup Guide
 
 ## Requirements
 - XAMPP (Apache + MySQL + PHP 7.4+)
